@@ -1,0 +1,15 @@
+$kind: http-request
+name: Update a todo
+url: "{{baseurl}}/api/todos/{{id}}"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Buy egg\",\r
+
+    \  \"completed\": true\r
+
+    }"
+order: 4251728526101730
+examples: ./.resources\Update a todo.resources\examples

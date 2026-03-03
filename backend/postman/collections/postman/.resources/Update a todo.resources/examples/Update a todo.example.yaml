@@ -1,0 +1,31 @@
+$kind: http-example
+name: Update a todo
+request:
+  url: "{{baseurl}}/api/todos/{{id}}"
+  method: PUT
+  body:
+    type: json
+    content: "{\r
+
+      \  \"title\": \"Buy egg\",\r
+
+      \  \"completed\": true\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "145"
+    etag: W/"91-usrCly6lpBUxMWnSwplLnSQDxtE"
+    date: Tue, 03 Mar 2026 15:46:21 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: '{"success":true,"message":"Todo updated
+      successfully.","data":{"id":7,"title":"Buy
+      egg","completed":true,"createdAt":"2026-03-03T15:45:56.266Z"}}'
+order: 1772552835205

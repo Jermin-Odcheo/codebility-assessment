@@ -1,0 +1,5 @@
+$kind: collection
+name: postman
+variables:
+  baseurl: ""
+  id: ""

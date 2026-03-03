@@ -1,0 +1,9 @@
+$kind: http-request
+name: Delete a todo
+url: "{{baseurl}}/api/todos/{{id}}"
+method: DELETE
+body:
+  type: json
+  content: ""
+order: 4377559566146513
+examples: ./.resources\Delete a todo.resources\examples

@@ -1,0 +1,6 @@
+$kind: http-request
+name: List all todos
+url: "{{baseurl}}/api/todos/"
+method: GET
+order: 1772551106183
+examples: ./.resources\List all todos.resources\examples

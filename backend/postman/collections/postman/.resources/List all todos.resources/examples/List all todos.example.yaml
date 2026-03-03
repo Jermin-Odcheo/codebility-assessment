@@ -1,0 +1,25 @@
+$kind: http-example
+name: List all todos
+request:
+  url: "{{baseurl}}/api/todos/"
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "297"
+    etag: W/"129-6CMDhgArFNZr+gvjOtmnvjU24hE"
+    date: Tue, 03 Mar 2026 15:46:52 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: '{"success":true,"data":[{"id":7,"title":"Buy
+      egg","completed":true,"createdAt":"2026-03-03T15:45:56.266Z"},{"id":8,"title":"Cook
+      a
+      meal","completed":false,"createdAt":"2026-03-03T15:46:18.648Z"},{"id":9,"title":"Clean
+      the
+      room","completed":false,"createdAt":"2026-03-03T15:46:50.690Z"}],"count":3}'
+order: 1772552817605

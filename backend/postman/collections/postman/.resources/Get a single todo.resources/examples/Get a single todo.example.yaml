@@ -1,0 +1,21 @@
+$kind: http-example
+name: Get a single todo
+request:
+  url: "{{baseurl}}/api/todos/{{id}}"
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "106"
+    etag: W/"6a-9Unu2eibZZ6LoAQPDbk9HfcRUcc"
+    date: Tue, 03 Mar 2026 15:47:01 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: '{"success":true,"data":{"id":7,"title":"Buy
+      egg","completed":true,"createdAt":"2026-03-03T15:45:56.266Z"}}'
+order: 1772552822333

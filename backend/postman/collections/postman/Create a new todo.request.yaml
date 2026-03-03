@@ -1,0 +1,14 @@
+$kind: http-request
+name: Create a new todo
+url: "{{baseurl}}/api/todos/"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Clean the room\",\r
+
+    \  \"completed\": false\r
+
+    }"
+order: 2867637215007787

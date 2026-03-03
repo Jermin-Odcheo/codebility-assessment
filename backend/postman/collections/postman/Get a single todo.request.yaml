@@ -1,0 +1,6 @@
+$kind: http-request
+name: Get a single todo
+url: "{{baseurl}}/api/todos/{{id}}"
+method: GET
+order: 2214598484826322
+examples: ./.resources\Get a single todo.resources\examples

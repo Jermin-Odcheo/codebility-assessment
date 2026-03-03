@@ -1,0 +1,25 @@
+$kind: http-example
+name: Delete a todo
+request:
+  url: "{{baseurl}}/api/todos/{{id}}"
+  method: DELETE
+  body:
+    type: json
+    content: ""
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "145"
+    etag: W/"91-jS33AU9WDCEIb+a+y9FGU3kna9E"
+    date: Tue, 03 Mar 2026 15:47:19 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: '{"success":true,"message":"Todo deleted
+      successfully.","data":{"id":7,"title":"Buy
+      egg","completed":true,"createdAt":"2026-03-03T15:45:56.266Z"}}'
+order: 1772552840874

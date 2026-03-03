@@ -1,0 +1,31 @@
+$kind: http-example
+name: Create a new todo
+request:
+  url: "{{baseurl}}/api/todos/"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \  \"title\": \"Clean the room\",\r
+
+      \  \"completed\": false\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "153"
+    etag: W/"99-i820P0J5UZs8+A3GtQSSaR66kQc"
+    date: Tue, 03 Mar 2026 15:46:50 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: '{"success":true,"message":"Todo created
+      successfully.","data":{"id":9,"title":"Clean the
+      room","completed":false,"createdAt":"2026-03-03T15:46:50.690Z"}}'
+order: 1772552828507
